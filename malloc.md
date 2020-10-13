@@ -14,7 +14,6 @@ UE4 malloc:
 Unity malloc:
 
 Other malloc:
-Microsoft mi-malloc:
-https://github.com/microsoft/mimalloc#Performance
+* Microsoft mi-malloc: https://github.com/microsoft/mimalloc#Performance
 
 
